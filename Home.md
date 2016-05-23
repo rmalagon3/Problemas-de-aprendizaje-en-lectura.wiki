@@ -1,0 +1,4 @@
+Welcome to the Problemas-de-aprendizaje-en-lectura wiki!
+
+ANALISIS  DEL PROBLEMA DE APRENDIZAJE LECTOESCRITOR
+Existen variedad  de  matices para  analizar el aprendizaje de cada persona, este aprendizaje inicia en el preescolar aparentemente, pero es allí donde se está empezando una serie de procesos  de adaptación. Es por eso que es necesario enfocar el aprendizaje en una serie de procesos cognitivos y lograr enlazar tanto los conocimientos previos como los que se iniciarán en el ambiente escolar. Según David Ausubel,” estos aprendizajes son llamados anclajes, porque  el conocimiento previo es un concepto que se relaciona  con la psicología cognitiva puesto que cada individuo almacena información  que ha sido relacionada con sus experiencias”. La psicología juega un papel importante  porque puede mejorar  la forma  de actuar de los estudiantes y de interpretar los textos; Vivenciar un proceso escolar satisfactorio que enriquezca inclusive la parte social
